@@ -7,13 +7,13 @@ const portfolioData = {
     name: "Said Abdullah",
     role: "Software Engineer",
     tagline: "Go, MongoDB, React · Malang",
-    headline: "Ten years on client web applications.",
+    headline: "10+ years on client web applications.",
     heroIntro:
-      "I build web software for analytics, MIS, and reporting—mostly Go, MongoDB, and React. Based in Malang. Most of the last decade was client work at EACIIT (remote, 2020–2026) and before that Wiyasa, Epson, and smaller shops in East Java.",
+      "I build web software for analytics, MIS, and reporting—mostly Go, MongoDB, and React. Based in Malang. Happy to talk about full-stack or backend-heavy roles.",
     locationShort: "Malang, Indonesia",
     aboutSnippet:
-      "Ten years in client-facing web apps: APIs, MongoDB schemas, React front ends, and whatever keeps production stable. Banks, manufacturers, and ops teams—not greenfield demos. I like code that's easy to change six months later. Earlier stack: C#/ASP.NET, Vue, Knockout, Kendo.",
-    bio: "Software engineer based in Malang. I work mainly in Go, MongoDB, and React on analytics, MIS, data quality, and reporting systems. From 2020 to 2026 I was at EACIIT, remote, on products for banking, manufacturing, and healthcare clients. Before that: Wiyasa (Go/React), a short stint at KANO, Epson Batam (C#/ASP.NET), and my first role in Malang. Happy to talk about full-stack or backend-heavy roles.",
+      "Newer work is Go, MongoDB, and React. Older screens I maintained were Knockout and Kendo. When a feature needed Python, it stayed behind the same API—Ask EPM on JKLC works that way.",
+    bio: "I like code that's easy to change six months later. Most of the work is client systems that stay in production: APIs, MongoDB schemas, React front ends, and whatever keeps them stable. Banks, manufacturers, and ops teams. From 2020 to 2026 I was at EACIIT, remote. Before that: Wiyasa (Go, React, Vue, Knockout), a short stint at KANO, Epson Batam (C#/ASP.NET), and my first role in Malang.",
     location: "Malang, East Java, Indonesia",
     email: "said.abdullah3@gmail.com",
     phone: "+62 852 3022 6810",
@@ -21,8 +21,8 @@ const portfolioData = {
     github: "[GITHUB URL]",
     linkedin: "https://www.linkedin.com/in/said-abdullah-595045105",
     resume: "./assets/documents/resume.pdf",
-    // Set to the public origin after deploy, e.g. "https://username.github.io"
-    siteUrl: "",
+    // Public site, no trailing slash. Used for the canonical URL and social image.
+    siteUrl: "https://alksaid.github.io/said.abdullah3.github.io",
     // Ganti file di assets/images/ (mis. profile.jpg) lalu sesuaikan path di bawah
     profileImage: "./assets/images/me.jpeg",
     logoInitial: "S"
@@ -35,11 +35,11 @@ const portfolioData = {
     },
     data: {
       title: "Data & platforms",
-      items: ["Apache Drill", "Apache Hive", "Solr", "MySQL", "PostgreSQL", "SQL Server", "Docker", "Nginx"]
+      items: ["Apache Drill", "Apache Hive", "Solr", "MySQL", "PostgreSQL", "SQL Server", "Docker", "Nginx", "DolphinScheduler"]
     },
     also: {
       title: "Also in my toolkit",
-      items: ["Python", "FastAPI", "LangGraph", "AWS Bedrock", "C# / ASP.NET", "Vue", "Knockout / Kendo UI", "PHP", "Java"]
+      items: ["Python", "FastAPI", "LangGraph", "AWS Bedrock", "ZeroMQ", "Webhooks", "C# / ASP.NET", "Vue", "Knockout / Kendo UI", "Node.js", "PHP", "Java"]
     }
   },
 
@@ -47,47 +47,49 @@ const portfolioData = {
     {
       title: "Software Engineer",
       company: "EACIIT",
-      location: "Surabaya, East Java, Indonesia · Remote",
-      duration: "Sep 2020 — Sep 2026",
+      location: "Remote",
+      duration: "Sep 2020 – Sep 2026",
       description:
         "Full-stack on Go, MongoDB, and React client products: analytics, MIS, data quality, and reporting. Feature work, releases, and production fixes.",
       achievements: [
-        "JKLC: sales and dealer analytics—forecasting, KPI dashboards, data pipelines (Go, React, MongoDB); Ask EPM language queries via Python behind the Go API",
-        "Continued development and maintenance of long-running client projects including Al Mansoori DDS Reporter",
-        "Built and improved product modules such as user management, user analytics, and chat",
-        "Worked on data-oriented solutions including SMARTDQ, RIDE (PetroAnalytica), and related platform features"
+        "JKLC: sales and dealer analytics—KPI dashboards, data pipelines, and ESF forecasting (I ran the models and surfaced the results). Ask EPM, the language queries, goes through the Go API to a Python service",
+        "Healthium Optimus (HML): MIS ingestion, validation, reconciliation, and executive reporting",
+        "SmartDQ: data-quality rules on Hive and other analytical sources. Design with the team; I built the services and the UI",
+        "SCB Data Mapping Tool: source-to-target mapping for Standard Chartered, including export for downstream ETL",
+        "AMALIA (AML search), Al Mansoori DDS Reporter, TBOMS, and RIDE (PetroAnalytica)",
+        "Shared modules across products: user management, analytics, chat, and file upload"
       ],
-      technologies: ["Golang", "MongoDB", "React", "Python", "FastAPI", "LangGraph", "AWS Bedrock", "REST APIs", "WebSocket", "JavaScript"]
+      technologies: ["Go", "MongoDB", "React", "Python", "FastAPI", "LangGraph", "AWS Bedrock", "REST APIs", "WebSocket", "JavaScript"]
     },
     {
       title: "Software Engineer",
       company: "PT KANO",
       location: "Surabaya, East Java, Indonesia",
-      duration: "Apr 2020 — Aug 2020",
+      duration: "Apr 2020 – Aug 2020",
       description: "Full-stack on an active delivery team.",
       achievements: [
-        "Built features with Go, MongoDB, and React alongside the rest of the team."
+        "Built features with Go, MongoDB, React, and C# alongside the rest of the team."
       ],
-      technologies: ["Golang", "JavaScript", "MongoDB", "React"]
+      technologies: ["Go", "MongoDB", "React", "C#", "JavaScript"]
     },
     {
       title: "Software Engineer",
       company: "PT Wiyasa Teknologi Nusantara",
       location: "Surabaya, East Java, Indonesia",
-      duration: "Feb 2016 — Mar 2020",
-      description: "Client projects: REST APIs, frontend modules, MongoDB integration, and application maintenance.",
+      duration: "Feb 2016 – Mar 2020",
+      description: "Client projects: REST APIs, Go backends, React, Vue, and Knockout front ends, MongoDB, and maintenance.",
       achievements: [
-        "Delivered solutions for projects including Melon, Ostro Contract Management, Nagarjuna Fertilizers, and SCB Pay",
-        "Built and maintained REST APIs, frontend modules, and integrated application workflows",
-        "Supported troubleshooting, system maintenance, and ongoing feature development"
+        "Worked on Melon, Ostro Contract Management, Nagarjuna Fertilizers, and SCB Pay",
+        "Built and maintained REST APIs, frontend modules, and the workflows between them",
+        "Troubleshooting, maintenance, and follow-on features after go-live"
       ],
-      technologies: ["Golang", "MongoDB", "React", "JavaScript", "REST APIs", "C#"]
+      technologies: ["Go", "MongoDB", "React", "Vue", "Knockout.js", "JavaScript", "REST APIs"]
     },
     {
       title: "Staff Programmer",
       company: "PT Epson Batam",
       location: "Batam, Kepulauan Riau, Indonesia",
-      duration: "Aug 2013 — Nov 2015",
+      duration: "Aug 2013 – Nov 2015",
       description: "Web and mobile enterprise applications.",
       achievements: [
         "Contributed to ELOBBY Application and GAPURO System Web & Mobile",
@@ -100,7 +102,7 @@ const portfolioData = {
       title: "Programmer",
       company: "CV Software Indonesia",
       location: "Malang, East Java, Indonesia",
-      duration: "Apr 2011 — Oct 2011",
+      duration: "Apr 2011 – Oct 2011",
       description: "Entry-level software development.",
       achievements: [
         "Application development using Java, PHP, JavaScript, and MySQL",
@@ -116,7 +118,7 @@ const portfolioData = {
       degree: "Bachelor's degree",
       major: "Information Technology",
       location: "Malang, East Java, Indonesia",
-      year: "2006 — 2010",
+      year: "2006 – 2010",
       gpa: "3.11"
     },
     {
@@ -124,7 +126,7 @@ const portfolioData = {
       degree: "Vocational high school",
       major: "",
       location: "Jombang, East Java, Indonesia",
-      year: "2003 — 2006",
+      year: "2003 – 2006",
       gpa: ""
     }
   ],
@@ -133,20 +135,21 @@ const portfolioData = {
     {
       id: "jklc-sales-dealer-analytics",
       featured: true,
+      org: "EACIIT",
       name: "JKLC Sales & Dealer Analytics Platform",
       category: "fullstack",
       categoryLabel: "Fullstack",
       description: "Sales and dealer analytics for JK Lakshmi Cement—forecasting, KPIs, dashboards, data pipelines, plus a language-based query feature (“Ask EPM”).",
       problem: "Sales and dealer teams were juggling spreadsheets and one-off reports for targets, forecasts, and KPIs.",
-      solution: "Go (Gin) + MongoDB + React for sales planning, KPI dashboards, and data pipelines; batch CLIs and schedulers for ingestion. Ask EPM (optional language queries) calls a Python service (LangGraph, Bedrock) through the main API.",
-      role: "Software Engineer — sales planning screens, data browser, APIs, MongoDB aggregations, caching, and wiring the Python query service.",
+      solution: "Go (Gin), MongoDB, and React for sales planning, KPI dashboards, and data pipelines. Batch CLIs and schedulers handle ingestion. ESF forecasts run in that pipeline and the UI shows the results. Ask EPM (language queries) calls a Python service (LangGraph, Bedrock) through the main API.",
+      role: "Software Engineer — sales planning screens, data browser, APIs, MongoDB aggregations, caching, ESF forecast runs, and wiring the Python query service.",
       technologies: [
-        "Golang",
+        "Go",
         "Gin",
         "MongoDB",
         "React",
         "Vite",
-        "MUI",
+        "Material UI",
         "Python",
         "FastAPI",
         "AWS Bedrock",
@@ -156,7 +159,7 @@ const portfolioData = {
         "JWT"
       ],
       features: [
-        "Sales planning & forecasting (simulations, LightGBM/ESF-style models, forecast insights)",
+        "Sales planning and forecasting: simulations, ESF model runs, and forecast insights. I ran the ESF models and put the results on the screens",
         "AO (Account Owner) performance vs target, escalations, and root-cause analysis",
         "Executive KPI dashboards and dealer analysis (shortfall, issues, reconciliation)",
         "Data browser for sales exploration and export",
@@ -182,15 +185,16 @@ const portfolioData = {
     {
       id: "healthium-optimus-mis",
       featured: true,
+      org: "EACIIT",
       name: "Healthium Optimus (HML)",
       category: "fullstack",
       categoryLabel: "Fullstack",
-      description: "Enterprise MIS automation platform for Healthium Medtech, unifying financial reporting, data ingestion, reconciliation, receivables analytics, and CEO/CFO/CXO dashboards in a single web application.",
-      problem: "Finance and operations teams needed a centralized system to ingest SAP and trial-balance data, validate mappings, reconcile multi-entity sales (HML+, UK, intercompany), and deliver timely MIS and executive insights instead of manual spreadsheets and fragmented tools.",
-      solution: "Delivered a modular full-stack platform with Golang REST services, MongoDB data layer, and a React (Vite + MUI) UI covering data management, automated validation, Group MIS, reconciliation, receivables, planning/ESF, role-based access, and deployment workflows across dev/UAT/production.",
+      description: "MIS for Healthium Medtech: financial reporting, ingestion, reconciliation, receivables, and CEO/CFO/CXO dashboards in one web app.",
+      problem: "Finance and operations were ingesting SAP and trial-balance data, checking mappings, and reconciling multi-entity sales (HML+, UK, intercompany) in spreadsheets and separate tools.",
+      solution: "Go REST services, MongoDB, and a React (Vite, Material UI) UI for data management, validation, Group MIS, reconciliation, receivables, planning/ESF, and role-based access. Deployed through dev, UAT, and production.",
       role: "Software Engineer — full-stack development, backend services, frontend modules, data workflows, and production support.",
       technologies: [
-        "Golang",
+        "Go",
         "Gin",
         "MongoDB",
         "React",
@@ -216,7 +220,7 @@ const portfolioData = {
         "Large-volume file ingestion and validation pipelines",
         "Keeping long-lived production data and UI modules consistent across releases"
       ],
-      results: "Production enterprise platform supporting Healthium’s MIS automation and executive reporting workflows, with structured UAT/release and MongoDB backup/restore processes.",
+      results: "In production for Healthium’s MIS and executive reporting, with UAT releases and MongoDB backup and restore.",
       github: "#",
       liveDemo: "#",
       image: "./assets/images/project-healthium-optimus.svg"
@@ -224,25 +228,27 @@ const portfolioData = {
     {
       id: "tbc-tboms",
       featured: true,
+      org: "EACIIT",
       name: "TBOMS — True Buddy Operations Management System",
       category: "fullstack",
       categoryLabel: "Fullstack",
       description:
-        "Enterprise investigation and case-management platform that unifies pre-investigation workflows, multi-source intelligence databases, reporting, and mobile access for consulting and compliance teams.",
+        "Investigation and case-management system: pre-investigation work, several intelligence databases, reporting, and mobile access.",
       problem:
-        "Investigation teams needed one place to manage cases end-to-end, query disparate public and commercial data sources, collaborate on findings, and produce reports—without juggling separate tools and manual exports.",
+        "Investigation teams needed one place for the case, the data sources, the write-up, and the report.",
       solution:
-        "Delivered a modular full-stack platform: a Go-based API layer with domain modules (case management, user access, notifications, and specialized data services), a React web client with dashboards and rich editors, supporting Node.js microservices for PDF export and web scraping, optional Python document services, plus PWA and Android for field use.",
+        "Go API split into domain modules (cases, access, notifications, and the data services), with long polling for updates. React for dashboards and editors, Node services for PDF export and scraping, optional Python for documents, plus a PWA and an Android shell.",
       role:
         "Software Engineer — backend services, frontend modules, integrations, production support.",
       technologies: [
-        "Golang",
+        "Go",
         "Gin",
         "MongoDB",
         "React",
         "Material UI",
         "REST APIs",
         "WebSockets",
+        "Long polling",
         "Node.js",
         "TypeScript",
         "Python",
@@ -266,7 +272,7 @@ const portfolioData = {
         "Operating a multi-runtime stack (Go, Node, Python) in production with Docker/PM2-style deployment"
       ],
       results:
-        "Production platform for investigation and case workflows across web and mobile.",
+        "In production for investigation and case work on web and mobile.",
       github: "#",
       liveDemo: "#",
       image: "./assets/images/project-tboms.svg"
@@ -274,19 +280,20 @@ const portfolioData = {
     {
       id: "smart-dq-platform",
       featured: true,
+      org: "EACIIT",
       name: "SmartDQ — Data Quality Platform",
       category: "fullstack",
       categoryLabel: "Fullstack",
       description:
-        "Enterprise data quality platform for defining, profiling, executing, and monitoring DQ rules across large analytical datasets, delivered as multiple Go microservices with a React web UI.",
+        "Data quality platform for writing, profiling, running, and watching DQ rules on large analytical datasets. Several Go services and a React UI.",
       problem:
-        "The organization needed a centralized way to govern data quality on Hive and other analytical sources—discover metadata, define validation rules, run checks on schedule, track failures, and manage remediation—not ad-hoc SQL and spreadsheets.",
+        "The client needed one place for data quality on Hive and other analytical sources: metadata, validation rules, scheduled checks, failures, and remediation. Before that it was ad-hoc SQL and spreadsheets.",
       solution:
-        "Designed and built a full-stack DQ suite: metadata and rule definition, profiling and analytics dashboards, rule execution engine, issue management, and user/ACL integration—querying federated data through Apache Drill and persisting configuration and results in MongoDB.",
+        "I worked on the design with the team, and I built the services and the UI: metadata and rules, profiling, the rule runner, issue tracking, and user/ACL. Queries go through Apache Drill. Configuration and results sit in MongoDB.",
       role:
         "Software Engineer — backend microservices (Go), API design, data integration (Drill/Hive/MongoDB), frontend features (React), deployment support, and production troubleshooting.",
       technologies: [
-        "Golang",
+        "Go",
         "Gin",
         "MongoDB",
         "React",
@@ -296,7 +303,7 @@ const portfolioData = {
         "Apache Hive",
         "REST APIs",
         "Nginx",
-        "Dolphin Scheduler"
+        "DolphinScheduler"
       ],
       features: [
         "Metadata catalog and dataset configuration",
@@ -313,7 +320,7 @@ const portfolioData = {
         "Aligning UI workflows with complex DQ domain logic"
       ],
       results:
-        "Production-grade platform deployed on Linux with systemd-managed services, supporting ongoing enterprise data quality operations and scheduled monitoring.",
+        "Running in production on Linux under systemd, with scheduled checks.",
       github: "#",
       liveDemo: "#",
       image: "./assets/images/project-smartdq.svg"
@@ -321,15 +328,16 @@ const portfolioData = {
     {
       id: "scb-data-mapping-tool",
       featured: true,
+      org: "EACIIT",
       name: "SCB Data Mapping Tool (DMT)",
       category: "fullstack",
       categoryLabel: "Fullstack",
-      description: "Enterprise data-mapping platform for Standard Chartered Bank (SCB), supporting metadata governance, source-to-target mapping, and export to downstream ETL (Informatica).",
-      problem: "The bank needed a centralized tool to define data objects, maintain mappings across source systems, analyze gaps, and export mapping artifacts consistently for integration teams.",
-      solution: "Delivered a full-stack web application with role-based access, rich CRUD for masters and mappings, visualization and statistics, bulk import/export, dynamic metadata via General Master, and structured logging for operations and audit.",
-      role: "Software Engineer — full-stack development on Go backend and progressive web UI, feature work, maintenance, and production support.",
+      description: "Data-mapping tool for Standard Chartered: metadata, source-to-target mapping, and export toward Informatica.",
+      problem: "The bank needed one tool to define data objects, keep mappings across source systems, see the gaps, and export mapping files the same way each time for the integration teams.",
+      solution: "Go backend and a Knockout/Kendo UI. Role-based access, CRUD for masters and mappings, gap analysis, bulk import/export (including Informatica), General Master for metadata that changes, and JSON logs for operations.",
+      role: "Software Engineer — Go backend and the Knockout/Kendo UI, feature work, maintenance, and production support.",
       technologies: [
-        "Golang",
+        "Go",
         "MongoDB",
         "Kendo UI",
         "Knockout.js",
@@ -354,23 +362,24 @@ const portfolioData = {
         "Ensuring reliable bulk operations and export pipelines for ETL consumers",
         "Operating a long-lived enterprise app with CI, coverage, and DB versioning"
       ],
-      results: "Production mapping tool with live deployments, CI build/coverage badges, semver releases (e.g. v1.0.3), and sustained maintenance by the SCB-DMT team.",
+      results: "In production, with semver releases (v1.0.3 among them) and CI coverage. Maintained with the SCB-DMT team.",
       github: "#",
-      liveDemo: "http://scbmappingtool.eaciitapp.com/",
+      liveDemo: "#",
       image: "./assets/images/project-scb-dmt.svg"
     },      
     {
       id: "amalia-aml-platform",
       featured: true,
+      org: "EACIIT",
       name: "AMALIA — Anti-Money Laundering Platform",
       category: "fullstack",
       categoryLabel: "Fullstack",
-      description: "Enterprise anti–money laundering (AML) platform for investigating corporate and officer relationships, searching multi-source entity data, and supporting compliance workflows (AMALIA v1).",
-      problem: "Compliance teams needed a unified system to search large corporate registries, visualize ownership and officer networks, resolve duplicate entities, and run investigations without sacrificing acceptable query performance on very large datasets.",
-      solution: "Delivered a Go-based web application with REST APIs and a browser UI, plus separate data-ingestion and orchestration pipelines that load, transform, and merge OpenCorporates-style and commercial registry (BvD) data into MongoDB. Implemented search (Single Search, Nexus), lazy-loaded network charts (D3), data browser, entity resolution, investigation and case management, risk scoring, and role-based access.",
+      description: "AML investigation app (v1): company and officer search, ownership networks, and the case workflow around them.",
+      problem: "Compliance teams needed search across large corporate registries, ownership and officer networks, duplicate entities resolved, and a place to run the investigation. Query time on the big collections had to stay acceptable.",
+      solution: "Go web app with REST APIs and a browser UI. Separate pipelines load, transform, and merge OpenCorporates-style and BvD registry data into MongoDB. Single Search and Nexus, lazy-loaded D3 network charts, a data browser, entity resolution, investigations, risk scoring, and role-based access.",
       role: "Software Engineer — full-stack development, MongoDB search and indexing strategy, API design, data pipeline integration, performance tuning (timeouts, lazy loading), and ongoing feature work.",
       technologies: [
-        "Golang",
+        "Go",
         "MongoDB",
         "REST APIs",
         "JavaScript",
@@ -397,7 +406,7 @@ const portfolioData = {
         "Loading deep relationship graphs without blocking the UI (level-based lazy APIs)",
         "Orchestrating long-running ETL from raw CSV through source to application databases"
       ],
-      results: "Production-oriented AML investigation platform integrating corporate registry data at scale, with documented module behavior, indexing strategy, and iterative performance improvements for search and network visualization.",
+      results: "Used for AML search and investigations. The parts I kept working were MongoDB indexing, search on multi-million-record collections, and lazy-loaded network charts.",
       github: "#",
       liveDemo: "#",
       image: "./assets/images/project-amalia-aml.svg"
@@ -405,19 +414,20 @@ const portfolioData = {
     {
       id: "al-mansoori-dds-reporter",
       featured: true,
+      org: "EACIIT",
       name: "Al Mansoori DDS Reporter",
       category: "fullstack",
       categoryLabel: "Fullstack",
       description:
-        "Enterprise web platform for drilling and field operations reporting (DDS Reporter), covering daily/MWD reports, dashboards, asset and logistics workflows, and supporting modules maintained as a long-lived production system.",
+        "Drilling and field-operations reporting (DDS Reporter): daily and MWD reports, dashboards, assets, jobs, logistics, and the modules around them. A long-lived production system.",
       problem:
-        "Operations teams needed one integrated system to capture drilling and field data, produce operational reports, and coordinate assets, jobs, logistics, and compliance—not scattered spreadsheets and ad hoc tools.",
+        "Operations teams needed one system for drilling and field data, the reports, and the assets, jobs, logistics, and compliance work that sat around them.",
       solution:
-        "Delivered a modular full-stack application: Go HTTP services with role-based access, MongoDB-backed data layers, and rich browser UIs for reporting, dashboards, master data, and operational modules—with batch utilities for Excel/CSV ingestion where needed.",
+        "Go services with role-based access, MongoDB, and Knockout/Kendo screens for reporting, dashboards, master data, and the operational modules. Excel/CSV batch utilities where ingestion needed them.",
       role:
         "Software Engineer — full-stack development, feature delivery, production maintenance, and troubleshooting across backend APIs, data models, and frontend reporting screens.",
       technologies: [
-        "Golang",
+        "Go",
         "MongoDB",
         "Knockout.js",
         "Kendo UI",
@@ -441,75 +451,79 @@ const portfolioData = {
         "Keeping data consistency and reliability across MongoDB-backed workflows and UI layers"
       ],
       results:
-        "Production-grade client platform (DDS Reporter) spanning dozens of functional areas—from field reporting to asset and logistics—suitable to describe as an ongoing enterprise engagement rather than a one-off MVP.",
+        "In production for field reporting, assets, jobs, and logistics. My work was features, fixes, and keeping the data workflows consistent across releases.",
       github: "#",
       liveDemo: "#",
       image: "./assets/images/project-1.svg"
     },
     {
       id: "ride-petroanalytica",
+      org: "EACIIT",
       name: "RIDE (PetroAnalytica)",
       category: "fullstack",
       categoryLabel: "Fullstack",
-      description: "Analytics-oriented application developed under the PetroAnalytica initiative, supporting data processing and application workflows for operational use.",
-      problem: "The project required a software platform to support analytics-related workflows and application features for business users.",
-      solution: "Contributed to full-stack development including backend services, data integration, and frontend application modules.",
-      role: "Software Engineer — application development, integration, and ongoing improvements.",
-      technologies: ["Golang", "MongoDB", "React", "REST APIs", "JavaScript"],
-      features: ["Analytics application workflows", "Backend API services", "Frontend application modules"],
-      challenges: ["Supporting analytics-related data flows", "Building maintainable full-stack modules for evolving requirements"],
-      results: "Continued development as part of the PetroAnalytica product line.",
+      description: "Analytics application on the PetroAnalytica line. I worked on the backend, data integration, and frontend modules.",
+      problem: "PetroAnalytica's analytics workflows needed to live in the application.",
+      solution: "I worked on backend services, data integration, and frontend modules in Go, MongoDB, and React.",
+      role: "Software Engineer — development, integration, and follow-on changes.",
+      technologies: ["Go", "MongoDB", "React", "REST APIs", "JavaScript"],
+      features: ["Analytics workflows in the app", "Backend APIs", "Frontend modules"],
+      challenges: ["Analytics data flows that kept changing with the product"],
+      results: "Continued as part of the PetroAnalytica line while I was on it.",
       github: "#",
       liveDemo: "#",
       image: "./assets/images/project-3.svg"
     },
     {
       id: "product-suite",
+      org: "EACIIT",
       name: "Product Suite — User Mgmt, Analytics & Chat",
       category: "fullstack",
       categoryLabel: "Fullstack",
-      description: "Internal product modules including user management, user analytics, and chat functionality, built as reusable platform components.",
-      problem: "The platform needed shared modules for user administration, usage analytics, and communication features across products.",
-      solution: "Developed and maintained modular full-stack components for user management, analytics, and chat as part of the broader product ecosystem.",
+      description: "Shared pieces used by more than one product: user management, usage analytics, and chat.",
+      problem: "The products needed shared user admin, usage analytics, and chat.",
+      solution: "Go, MongoDB, and React modules, integrated into the products that used them. The chat used WebSockets and ZeroMQ.",
       role: "Software Engineer — module design, implementation, integration, and maintenance.",
-      technologies: ["Golang", "MongoDB", "React", "REST APIs", "WebSocket"],
-      features: ["User management", "User analytics", "Chat functionality", "Shared platform modules"],
-      challenges: ["Designing reusable modules across products", "Integrating authentication, analytics, and real-time communication needs"],
-      results: "Delivered core platform modules used across multiple product features.",
+      technologies: ["Go", "MongoDB", "React", "REST APIs", "WebSocket", "ZeroMQ"],
+      features: ["User management", "Usage analytics", "Chat (WebSocket and ZeroMQ)"],
+      challenges: ["Making the same modules fit more than one product", "Auth, analytics, and real-time chat in one place"],
+      results: "Used from more than one product.",
       github: "#",
       liveDemo: "#",
       image: "./assets/images/project-1.svg"
     },
     {
       id: "nagarjuna-fertilizers",
-      name: "Nagarjuna Fertilizers Project",
+      org: "Wiyasa · 2017–2018",
+      name: "Nagarjuna Fertilizers",
       category: "fullstack",
       categoryLabel: "Fullstack",
-      description: "Enterprise application project delivered between 2017 and 2018, supporting business workflows for Nagarjuna Fertilizers.",
-      problem: "The client required a software solution to support operational and business workflow needs.",
-      solution: "Contributed to full-stack application development including backend services, frontend interfaces, and system integration.",
-      role: "Software Engineer — implementation, integration, and project delivery support.",
-      technologies: ["Golang", "MongoDB", "JavaScript", "REST APIs"],
-      features: ["Business workflow support", "Backend services", "Frontend application modules"],
-      challenges: ["Delivering application features within client project timelines", "Integrating application layers with business processes"],
-      results: "Completed client project delivery during 2017–2018 engagement.",
+      description: "Web application for Nagarjuna Fertilizers, while I was at Wiyasa (2017–2018).",
+      problem: "Nagarjuna Fertilizers needed their operational workflows in a web application.",
+      solution: "I worked on the Go services, the frontend, and the integration between them.",
+      role: "Software Engineer at Wiyasa — implementation and delivery through 2017–2018.",
+      technologies: ["Go", "MongoDB", "JavaScript", "REST APIs"],
+      features: ["Backend services", "Frontend modules", "Integration between the two"],
+      challenges: ["Fitting the work into the client timeline"],
+      results: "Delivered in the 2017–2018 engagement.",
       github: "#",
       liveDemo: "#",
       image: "./assets/images/project-2.svg"
     },
     {
       id: "gapuro-system",
+      org: "Epson Batam · 2014–2015",
       name: "GAPURO System Web & Mobile",
       category: "fullstack",
       categoryLabel: "Fullstack",
-      description: "Web and mobile system developed between 2014 and 2015, supporting GAPURO business operations across multiple application layers.",
-      problem: "The client needed an integrated web and mobile solution to support operational workflows.",
-      solution: "Contributed to the development of web and mobile application components, backend integration, and system maintenance.",
-      role: "Software Engineer — web and mobile application development.",
+      description: "Web and mobile system for GAPURO operations, 2014–2015, while I was at Epson Batam.",
+      problem: "GAPURO's operations needed to run on both web and mobile.",
+      solution: "I worked on the web screens, the mobile side, and the ASP.NET services behind them.",
+      role: "Staff Programmer — web and mobile development and maintenance.",
       technologies: ["JavaScript", "HTML5", "CSS", "C#", "ASP.NET MVC"],
-      features: ["Web application modules", "Mobile application support", "Integrated business workflows"],
-      challenges: ["Supporting both web and mobile application requirements", "Maintaining consistency across application layers"],
-      results: "Delivered as part of a multi-year client engagement at PT Epson Batam.",
+      features: ["Web modules", "Mobile support", "Operational workflows used by both"],
+      challenges: ["Keeping web and mobile on the same workflows"],
+      results: "Shipped during my time at PT Epson Batam.",
       github: "#",
       liveDemo: "#",
       image: "./assets/images/project-3.svg"

@@ -335,7 +335,7 @@ function populatePersonal(personal) {
   }
 
   setHref("hero-email", `mailto:${personal.email}`);
-  setText("hero-email", personal.email);
+  setText("hero-email", "Email");
   setHref("footer-email", `mailto:${personal.email}`);
   setHref("contact-email", `mailto:${personal.email}`);
   setText("contact-email", personal.email);
@@ -472,18 +472,17 @@ function renderProjects() {
     .map((project, index) => {
       const number = String(index + 1).padStart(2, "0");
       const tone = index % 2 === 0 ? "case--navy" : "case--stone";
-      const showDetail = index < 3;
+      const stack = (project.technologies || []).slice(0, 5).join("  /  ");
       return `<article class="case ${tone}">
         <button class="case__open" ${openAttrs(project)}>
           <span class="case__num">${number}</span>
           <span class="case__copy">
+            ${project.org ? `<span class="case__org">${escapeHtml(project.org)}</span>` : ""}
             <span class="case__name">${escapeHtml(project.name)}</span>
             <span class="case__desc">${escapeHtml(project.description)}</span>
-            ${showDetail && project.problem ? `<span class="case__detail">${escapeHtml(project.problem)}</span>` : ""}
-            ${showDetail && project.role ? `<span class="case__role">${escapeHtml(project.role)}</span>` : ""}
           </span>
           <span class="case__side">
-            <span class="case__stack">${escapeHtml((project.technologies || []).join("  /  "))}</span>
+            <span class="case__stack">${escapeHtml(stack)}</span>
             <span class="case__cta">Open case notes</span>
           </span>
         </button>
@@ -501,7 +500,7 @@ function renderProjects() {
               (project) => `
             <li>
               <button type="button" class="work-earlier__item" data-project-id="${escapeHtml(project.id)}" aria-haspopup="dialog" aria-label="Case notes: ${escapeHtml(project.name)}">
-                <span class="work-earlier__name">${escapeHtml(project.name)}</span>
+                <span class="work-earlier__name">${escapeHtml(project.name)}${project.org ? `<span class="work-earlier__org">${escapeHtml(project.org)}</span>` : ""}</span>
                 <span class="work-earlier__summary">${escapeHtml(project.description)}</span>
               </button>
             </li>`

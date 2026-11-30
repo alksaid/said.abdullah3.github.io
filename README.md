@@ -26,7 +26,7 @@ The page reads that object on load. Keep facts aligned with the résumé in `ass
 
 `personal.github` is unused until it is a real `https://` URL. Placeholder values are not shown.
 
-`personal.siteUrl` stays empty until the site has a public address. After deploy, set it to the origin with no trailing slash, for example `https://username.github.io` or `https://username.github.io/repository`. That value is used for the canonical URL and Open Graph image. Paths in the HTML are relative, so the same files work at the domain root or in a project subpath.
+`personal.siteUrl` is the public address with no trailing slash (`https://alksaid.github.io/said.abdullah3.github.io`). That value is used for the canonical URL and Open Graph image. Paths in the HTML are relative, so the same files work at the domain root or in a project subpath.
 
 Profile photo: `assets/images/me.jpeg`.  
 Résumé: `assets/documents/resume.pdf`.
