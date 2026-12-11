@@ -1,0 +1,17 @@
+---
+description: Do not run PowerShell or any terminal on this Windows machine
+alwaysApply: true
+---
+
+# Shell is unavailable
+
+PowerShell cannot start on this Windows machine. Do not call the shell, and do not retry after this failure:
+
+```
+The shell cannot be started. A failure occurred during initialization:
+Could not load file or assembly 'System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089' or one of its dependencies. The system cannot find the file specified.
+```
+
+Ignore terminal commands, including `pytest`, `git`, and `py`. The user runs those manually. Do not suggest a cmd or PowerShell workaround unless the user asks.
+
+When a commit comment is requested, choose the prefix from the changed files in the conversation. Do not run `git status`, `git diff`, or `git log`.

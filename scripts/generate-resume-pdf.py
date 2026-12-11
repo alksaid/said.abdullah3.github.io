@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Generate assets/documents/resume.pdf from portfolio-aligned content."""
+"""Generate assets/documents/Said-Abdullah-Resume.pdf from the current resume wording.
+
+Does not replace assets/documents/resume.pdf. That file is the previous one-page PDF.
+"""
 
 import os
 from pathlib import Path
@@ -14,7 +17,8 @@ except ImportError:
     )
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "assets" / "documents" / "resume.pdf"
+# New file on purpose. assets/documents/resume.pdf is the previous PDF and is left in place.
+OUT = ROOT / "assets" / "documents" / "Said-Abdullah-Resume.pdf"
 NEXT_LINE = {"new_x": XPos.LMARGIN, "new_y": YPos.NEXT}
 
 
@@ -98,71 +102,82 @@ def main() -> None:
     paragraph(
         pdf,
         "Malang, East Java, Indonesia  |  said.abdullah3@gmail.com  |  +62 852 3022 6810\n"
-        "linkedin.com/in/said-abdullah-595045105",
+        "linkedin.com/in/said-abdullah-595045105  |  http://said-abdullah.my.id/",
     )
     pdf.ln(2)
+
+    pdf.set_title("Said Abdullah - Resume")
+    pdf.set_author("Said Abdullah")
 
     section_title(pdf, "Summary")
     pdf.set_font(pdf.font_family, "", 10)
     paragraph(
         pdf,
-        "Software engineer with 10+ years building analytics, MIS, data quality, and reporting "
-        "applications. Mostly Go, MongoDB, and React. Based in Malang. EACIIT, remote, Sep 2020–Sep 2026. "
-        "Earlier stack includes C#/ASP.NET, Vue, Knockout, Kendo UI, and SQL.",
+        "Software engineer with 10+ years building client web applications for analytics, "
+        "MIS (management information systems), data quality, and reporting. Recent work is Go, "
+        "MongoDB, and React, including Python services kept behind the same API. Based in Malang. "
+        "Most recently Software Engineer at EACIIT (remote, Sep 2020-Sep 2026). Earlier experience "
+        "includes C#/ASP.NET, Vue, Knockout.js, Kendo UI, and SQL. "
+        "Project notes: http://said-abdullah.my.id/",
     )
 
     section_title(pdf, "Skills")
     pdf.set_font(pdf.font_family, "", 9)
     paragraph(
         pdf,
-        "Backend: Go, REST, WebSockets, webhooks, ZeroMQ, C#, ASP.NET MVC, Java, PHP, Node.js\n"
+        "Backend: Go (Gin), REST, WebSockets, webhooks, ZeroMQ, C#, ASP.NET MVC, Java, PHP, Node.js\n"
         "Frontend: React, Vue, JavaScript, HTML/CSS, Knockout.js, Kendo UI\n"
-        "Databases: MongoDB, MySQL, PostgreSQL, SQL Server\n"
-        "Python / AI: Python, FastAPI, LangGraph, AWS Bedrock\n"
-        "Data & ops: Drill, Hive, Solr, DolphinScheduler, Git, Docker, Nginx, production support",
+        "Databases: MongoDB, MySQL, PostgreSQL, SQL Server (PT Epson Batam)\n"
+        "Python: Python, FastAPI, LangGraph, AWS Bedrock\n"
+        "Data and operations: Apache Drill, Apache Hive, Solr (Melon and TBC / TBOMS), DolphinScheduler, Git, Docker, Nginx, production support",
     )
 
     section_title(pdf, "Experience")
 
     jobs = [
         (
-            "Software Engineer — EACIIT",
-            "Sep 2020 – Sep 2026  |  Remote",
-            "Go / MongoDB / React — analytics, MIS, data quality, reporting.",
+            "Software Engineer, EACIIT",
+            "Sep 2020 - Sep 2026  |  Remote",
+            "Client products for analytics, MIS, data quality, and reporting.",
             [
-                "JKLC: sales/dealer analytics—ESF forecasting (ran the models and surfaced the results), KPI dashboards, data pipelines (Go, React, MongoDB); Ask EPM via Python behind the Go API.",
-                "HML: MIS ingestion, validation, reconciliation, executive reporting.",
-                "SmartDQ & DMT (Standard Chartered): data quality and mapping platforms.",
-                "AMALIA (AML); Al Mansoori DDS Reporter; TBOMS; RIDE; shared user, analytics, chat, and file-upload modules.",
+                "Built sales-planning screens, a data browser, APIs, and MongoDB aggregations with caching for JK Lakshmi Cement's sales and dealer analytics platform (Go, React, MongoDB), including ESF forecast runs (simple exponential smoothing with MAPE-based alpha optimization and business-rule adjustments) shown in the UI.",
+                "Connected Ask EPM, the platform's language-query feature, from the Go API to a Python service (FastAPI, LangGraph, AWS Bedrock).",
+                "Built and supported Healthium Optimus, an MIS for Healthium Medtech: file ingestion and validation, multi-entity reconciliation, receivables, and CEO/CFO/CXO reporting, released through development, UAT, and production.",
+                "Worked with the team on the design of SmartDQ and built the services and UI for profiling, configurable data-quality rules, and scheduled checks on Hive and other analytical sources through Apache Drill.",
+                "Built and maintained Standard Chartered's Data Mapping Tool with the SCB-DMT team (Go, MongoDB, Knockout.js, Kendo UI): source-to-target mapping, gap analysis, and repeatable export to Informatica, through versioned releases including v1.0.3.",
+                "Developed AMALIA, an anti-money-laundering search application: company and officer lookup, ownership networks, and entity resolution, with MongoDB indexing and lazy-loaded relationship charts on multi-million-record collections.",
+                "Maintained the Al Mansoori Directional Drilling Services (DDS) Reporter, and contributed to TBC / TBOMS (True Buddy Operations Management System; Solr search) and to RIDE on the PetroAnalytica line.",
+                "Built and integrated shared modules - user management, usage analytics, chat (WebSocket and ZeroMQ), and file upload - used by more than one product.",
             ],
         ),
         (
-            "Software Engineer — PT KANO",
-            "Apr 2020 – Aug 2020  |  Surabaya",
+            "Software Engineer, PT KANO",
+            "Apr 2020 - Aug 2020  |  Surabaya",
             None,
-            ["Full-stack with Go, MongoDB, React, and C#."],
+            ["Built features with Go, MongoDB, React, and C# alongside the rest of an active delivery team."],
         ),
         (
-            "Software Engineer — PT Wiyasa Teknologi Nusantara",
-            "Feb 2016 – Mar 2020  |  Surabaya",
+            "Software Engineer, PT Wiyasa Teknologi Nusantara",
+            "Feb 2016 - Mar 2020  |  Surabaya",
             None,
             [
-                "Client web apps: REST APIs, Go, React/Vue/Knockout, MongoDB (Melon, Ostro, Nagarjuna, SCB Pay).",
+                "Delivered client web applications for Melon (Solr search), Ostro Contract Management, Nagarjuna Fertilizers, and SCB Pay.",
+                "Built and maintained REST APIs, React, Vue, and Knockout.js front ends, and MongoDB-backed workflows, including fixes after go-live.",
             ],
         ),
         (
-            "Staff Programmer — PT Epson Batam",
-            "Aug 2013 – Nov 2015  |  Batam",
+            "Staff Programmer, PT Epson Batam",
+            "Aug 2013 - Nov 2015  |  Batam",
             None,
             [
-                "Enterprise web/mobile (ELOBBY, GAPURO, SWA Analysis); C#, ASP.NET MVC, PHP.",
+                "Contributed to ELOBBY and GAPURO System Web and Mobile, and supported SWA Analysis, using C#, ASP.NET MVC, PHP, JavaScript, and SQL Server.",
             ],
         ),
         (
-            "Programmer — CV Software Indonesia",
-            "Apr 2011 – Oct 2011  |  Malang",
+            "Programmer, CV Software Indonesia",
+            "Apr 2011 - Oct 2011  |  Malang",
             None,
-            ["Java, PHP, JavaScript, MySQL."],
+            ["Developed application features with Java, PHP, JavaScript, and MySQL, including data-mining work on this job."],
         ),
     ]
 
@@ -184,9 +199,8 @@ def main() -> None:
     pdf.set_text_color(50, 50, 50)
     paragraph(
         pdf,
-        "Bachelor's degree, Information Technology (S.Kom) — STMIK PPKIA Pradnya Paramita, "
-        "Malang · 2006 – 2010 · GPA 3.11\n"
-        "SMK Telkom Darul Ulum, Jombang · 2003 – 2006",
+        "Bachelor's degree, Information Technology (S.Kom) - STMIK PPKIA Pradnya Paramita, "
+        "Malang - 2006-2010",
     )
 
     OUT.parent.mkdir(parents=True, exist_ok=True)

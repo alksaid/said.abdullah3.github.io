@@ -4,54 +4,59 @@
   <meta charset="UTF-8">
   <title>Said Abdullah — Resume</title>
   <style>
-    @page { size: A4; margin: 14mm 16mm; }
+    @page { size: A4; margin: 12mm 14mm; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: "Segoe UI", Calibri, Arial, sans-serif;
+      font-family: Calibri, "Segoe UI", Arial, sans-serif;
       font-size: 10.5pt;
-      line-height: 1.45;
+      line-height: 1.38;
       color: #111;
       max-width: 210mm;
       margin: 0 auto;
-      padding: 14mm 16mm;
+      padding: 12mm 14mm 14mm;
+      background: #fff;
     }
-    h1 { font-size: 20pt; font-weight: 700; letter-spacing: -0.02em; }
-    .headline { font-size: 11pt; font-weight: 600; color: #333; margin-top: 2px; }
+    h1 {
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      line-height: 1.1;
+    }
+    .headline {
+      font-size: 11pt;
+      font-weight: 700;
+      margin-top: 2px;
+    }
     .contact {
-      margin-top: 8px;
-      font-size: 9.5pt;
-      color: #444;
-      line-height: 1.5;
-    }
-    .contact a { color: #1a56db; text-decoration: none; }
-    hr { border: none; border-top: 1px solid #ccc; margin: 12px 0; }
-    h2 {
+      margin-top: 6px;
       font-size: 10pt;
+      line-height: 1.4;
+    }
+    .contact a { color: #111; text-decoration: none; }
+    h2 {
+      font-size: 11pt;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: #222;
-      margin-bottom: 6px;
+      letter-spacing: 0.08em;
+      margin: 11px 0 4px;
+      padding-bottom: 2px;
+      border-bottom: 1px solid #111;
     }
-    p { margin-bottom: 8px; color: #333; }
-    .job { margin-bottom: 10px; }
-    .job-header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 4px 12px;
-      margin-bottom: 2px;
-    }
+    p { margin: 0 0 4px; }
+    .summary { margin-top: 4px; }
+    .job { margin: 8px 0 0; }
+    .job-line { margin: 0; }
     .job-title { font-weight: 700; }
-    .job-meta { font-size: 9.5pt; color: #555; }
-    ul { margin: 0 0 6px 18px; padding: 0; }
-    li { margin-bottom: 3px; color: #333; }
-    .skills { font-size: 9.5pt; color: #333; }
-    .skills strong { color: #111; }
-    .edu-row { margin-bottom: 4px; }
+    .job-context { margin: 1px 0 2px; }
+    ul { margin: 2px 0 0 18px; padding: 0; }
+    li { margin: 0 0 2px; }
+    .skills { margin: 2px 0; }
+    .edu-row { margin: 2px 0; }
     @media print {
       body { padding: 0; }
-      a { color: #111; }
+      a { color: #111; text-decoration: none; }
+      h2, .job-line { break-after: avoid; }
+      li { break-inside: avoid; }
     }
   </style>
 </head>
@@ -63,95 +68,76 @@
       Malang, East Java, Indonesia ·
       <a href="mailto:said.abdullah3@gmail.com">said.abdullah3@gmail.com</a> ·
       +62 852 3022 6810 ·
-      <a href="https://www.linkedin.com/in/said-abdullah-595045105">linkedin.com/in/said-abdullah-595045105</a>
+      <a href="https://www.linkedin.com/in/said-abdullah-595045105">linkedin.com/in/said-abdullah-595045105</a> ·
+      <a href="http://said-abdullah.my.id/">said-abdullah.my.id</a>
     </p>
   </header>
 
-  <hr>
-
   <section>
     <h2>Summary</h2>
-    <p>
-      Software engineer with 10+ years on client web apps—mostly <strong>Go</strong>, <strong>MongoDB</strong>, and
-      <strong>React</strong> (analytics, MIS, data quality, reporting). Based in Malang. EACIIT, remote, Sep 2020–Sep 2026.
-      Earlier: C#/ASP.NET, Vue, Knockout/Kendo, SQL.
-    </p>
+    <p class="summary">Software engineer with 10+ years building client web applications for analytics, MIS (management information systems), data quality, and reporting. Recent work is Go, MongoDB, and React, including Python services kept behind the same API. Based in Malang. Most recently Software Engineer at EACIIT (remote, Sep 2020–Sep 2026). Earlier experience includes C#/ASP.NET, Vue, Knockout.js, Kendo UI, and SQL. Project notes: <a href="http://said-abdullah.my.id/">said-abdullah.my.id</a>.</p>
   </section>
 
   <section>
     <h2>Skills</h2>
-    <p class="skills">
-      <strong>Backend:</strong> Go (Gin), REST, WebSockets, webhooks, ZeroMQ, C#, ASP.NET MVC, Java, PHP, Node.js ·
-      <strong>Frontend:</strong> React, Vue, JavaScript, HTML/CSS, Knockout.js, Kendo UI ·
-      <strong>Databases:</strong> MongoDB, MySQL, PostgreSQL, SQL Server ·
-      <strong>Python / AI:</strong> Python, FastAPI, LangGraph, AWS Bedrock ·
-      <strong>Data &amp; ops:</strong> Drill, Hive, Solr, DolphinScheduler, Git, Docker, Nginx, production support
-    </p>
+    <p class="skills"><strong>Backend:</strong> Go (Gin), REST, WebSockets, webhooks, ZeroMQ, C#, ASP.NET MVC, Java, PHP, Node.js</p>
+    <p class="skills"><strong>Frontend:</strong> React, Vue, JavaScript, HTML/CSS, Knockout.js, Kendo UI</p>
+    <p class="skills"><strong>Databases:</strong> MongoDB, MySQL, PostgreSQL, SQL Server (PT Epson Batam)</p>
+    <p class="skills"><strong>Python:</strong> Python, FastAPI, LangGraph, AWS Bedrock</p>
+    <p class="skills"><strong>Data and operations:</strong> Apache Drill, Apache Hive, Solr (Melon and TBC / TBOMS), DolphinScheduler, Git, Docker, Nginx, production support</p>
   </section>
 
   <section>
     <h2>Experience</h2>
 
     <article class="job">
-      <div class="job-header">
-        <span class="job-title">Software Engineer — EACIIT</span>
-        <span class="job-meta">Sep 2020 – Sep 2026 · Remote</span>
-      </div>
-      <p class="job-meta">Go / MongoDB / React on client products: analytics, MIS, data quality, reporting.</p>
+      <p class="job-line"><span class="job-title">Software Engineer, EACIIT</span> · Sep 2020 – Sep 2026 · Remote</p>
+      <p class="job-context">Client products for analytics, MIS, data quality, and reporting.</p>
       <ul>
-        <li>JKLC: sales/dealer analytics—ESF forecasting (ran the models and surfaced the results), KPI dashboards, data pipelines (Go, React, MongoDB); Ask EPM via Python behind the Go API.</li>
-        <li>Healthium Optimus (HML): MIS ingestion, validation, reconciliation, executive reporting.</li>
-        <li>SmartDQ &amp; Data Mapping Tool (Standard Chartered): data quality and source-to-target mapping platforms.</li>
-        <li>AMALIA (AML search); Al Mansoori DDS Reporter; TBOMS; RIDE (PetroAnalytica).</li>
-        <li>Shared modules: user management, analytics, chat, file upload.</li>
+        <li>Built sales-planning screens, a data browser, APIs, and MongoDB aggregations with caching for JK Lakshmi Cement’s sales and dealer analytics platform (Go, React, MongoDB), including ESF forecast runs (simple exponential smoothing with MAPE-based alpha optimization and business-rule adjustments) shown in the UI.</li>
+        <li>Connected Ask EPM, the platform’s language-query feature, from the Go API to a Python service (FastAPI, LangGraph, AWS Bedrock).</li>
+        <li>Built and supported Healthium Optimus, an MIS for Healthium Medtech: file ingestion and validation, multi-entity reconciliation, receivables, and CEO/CFO/CXO reporting, released through development, UAT, and production.</li>
+        <li>Worked with the team on the design of SmartDQ and built the services and UI for profiling, configurable data-quality rules, and scheduled checks on Hive and other analytical sources through Apache Drill.</li>
+        <li>Built and maintained Standard Chartered’s Data Mapping Tool with the SCB-DMT team (Go, MongoDB, Knockout.js, Kendo UI): source-to-target mapping, gap analysis, and repeatable export to Informatica, through versioned releases including v1.0.3.</li>
+        <li>Developed AMALIA, an anti-money-laundering search application: company and officer lookup, ownership networks, and entity resolution, with MongoDB indexing and lazy-loaded relationship charts on multi-million-record collections.</li>
+        <li>Maintained the Al Mansoori Directional Drilling Services (DDS) Reporter, and contributed to TBC / TBOMS (True Buddy Operations Management System; Solr search) and to RIDE on the PetroAnalytica line.</li>
+        <li>Built and integrated shared modules — user management, usage analytics, chat (WebSocket and ZeroMQ), and file upload — used by more than one product.</li>
       </ul>
     </article>
 
     <article class="job">
-      <div class="job-header">
-        <span class="job-title">Software Engineer — PT KANO</span>
-        <span class="job-meta">Apr 2020 – Aug 2020 · Surabaya</span>
-      </div>
+      <p class="job-line"><span class="job-title">Software Engineer, PT KANO</span> · Apr 2020 – Aug 2020 · Surabaya</p>
       <ul>
-        <li>Full-stack delivery with Go, MongoDB, React, and C# within active project timelines.</li>
+        <li>Built features with Go, MongoDB, React, and C# alongside the rest of an active delivery team.</li>
       </ul>
     </article>
 
     <article class="job">
-      <div class="job-header">
-        <span class="job-title">Software Engineer — PT Wiyasa Teknologi Nusantara</span>
-        <span class="job-meta">Feb 2016 – Mar 2020 · Surabaya</span>
-      </div>
+      <p class="job-line"><span class="job-title">Software Engineer, PT Wiyasa Teknologi Nusantara</span> · Feb 2016 – Mar 2020 · Surabaya</p>
       <ul>
-        <li>Client web apps: REST APIs, Go Backend, React/Vue/Knockout.js frontends, MongoDB integration, maintenance (Melon, Ostro, Nagarjuna, SCB Pay).</li>
+        <li>Delivered client web applications for Melon (Solr search), Ostro Contract Management, Nagarjuna Fertilizers, and SCB Pay.</li>
+        <li>Built and maintained REST APIs, React, Vue, and Knockout.js front ends, and MongoDB-backed workflows, including fixes after go-live.</li>
       </ul>
     </article>
 
     <article class="job">
-      <div class="job-header">
-        <span class="job-title">Staff Programmer — PT Epson Batam</span>
-        <span class="job-meta">Aug 2013 – Nov 2015 · Batam</span>
-      </div>
+      <p class="job-line"><span class="job-title">Staff Programmer, PT Epson Batam</span> · Aug 2013 – Nov 2015 · Batam</p>
       <ul>
-        <li>Enterprise web and mobile apps (ELOBBY, GAPURO Web &amp; Mobile, SWA Analysis); C#, ASP.NET MVC, PHP, JavaScript.</li>
+        <li>Contributed to ELOBBY and GAPURO System Web and Mobile, and supported SWA Analysis, using C#, ASP.NET MVC, PHP, JavaScript, and SQL Server.</li>
       </ul>
     </article>
 
     <article class="job">
-      <div class="job-header">
-        <span class="job-title">Programmer — CV Software Indonesia</span>
-        <span class="job-meta">Apr 2011 – Oct 2011 · Malang</span>
-      </div>
+      <p class="job-line"><span class="job-title">Programmer, CV Software Indonesia</span> · Apr 2011 – Oct 2011 · Malang</p>
       <ul>
-        <li>Entry-level development: Java, PHP, JavaScript, MySQL.</li>
+        <li>Developed application features with Java, PHP, JavaScript, and MySQL, including data-mining work on this job.</li>
       </ul>
     </article>
   </section>
 
   <section>
     <h2>Education</h2>
-    <p class="edu-row"><strong>Bachelor’s degree, Information Technology (S.Kom)</strong> — STMIK PPKIA Pradnya Paramita, Malang · 2006 – 2010 · GPA 3.11</p>
-    <p class="edu-row">SMK Telkom Darul Ulum, Jombang · 2003 – 2006</p>
+    <p class="edu-row"><strong>Bachelor’s degree, Information Technology (S.Kom)</strong> — STMIK PPKIA Pradnya Paramita, Malang · 2006 – 2010</p>
   </section>
 
 </body>

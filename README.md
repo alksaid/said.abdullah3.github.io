@@ -26,10 +26,10 @@ The page reads that object on load. Keep facts aligned with the résumé in `ass
 
 `personal.github` is unused until it is a real `https://` URL. Placeholder values are not shown.
 
-`personal.siteUrl` is the public address with no trailing slash (`https://alksaid.github.io/said.abdullah3.github.io`). That value is used for the canonical URL and Open Graph image. Paths in the HTML are relative, so the same files work at the domain root or in a project subpath.
+`personal.siteUrl` is the public address with no trailing slash (`http://said-abdullah.my.id`). That value is used for the canonical URL and Open Graph image. Paths in the HTML are relative, so the same files work at the domain root or in a project subpath.
 
 Profile photo: `assets/images/me.jpeg`.  
-Résumé: `assets/documents/resume.pdf`.
+Résumé: `assets/documents/resume.html` (the page the site opens). `assets/documents/resume.pdf` is the previous PDF and is left in place. `scripts/generate-resume-pdf.py` writes a new file, `assets/documents/Said-Abdullah-Resume.pdf`. Printing `resume.html` is the formatted version.
 
 Private application notes in `docs/` are listed in `.gitignore` and are not part of the public site.
 

@@ -237,7 +237,9 @@ function renderDynamicContent() {
 }
 
 function applyDocumentMeta(personal) {
-  const description = `${personal.name} — ${personal.role} in ${personal.locationShort || "Malang"}. ${personal.headline || personal.tagline}`;
+  const description =
+    personal.metaDescription ||
+    `${personal.name} — ${personal.role} in ${personal.locationShort || "Malang"}. ${personal.headline || personal.tagline}`;
   document.title = `${personal.name} | ${personal.role}`;
 
   const descriptionMeta = document.querySelector('meta[name="description"]');
@@ -286,7 +288,7 @@ function applyDocumentMeta(personal) {
     "@type": "Person",
     name: personal.name,
     jobTitle: personal.role,
-    email: personal.email ? `mailto:${personal.email}` : undefined,
+    email: personal.email || undefined,
     telephone: personal.phone || undefined,
     description: personal.bio || undefined,
     address: {
