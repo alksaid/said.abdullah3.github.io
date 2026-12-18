@@ -448,12 +448,14 @@ function renderEducation() {
     .map((edu) => {
       const credential = [edu.degree, edu.major].filter(Boolean).join(", ");
       const gpa = edu.gpa ? ` · GPA ${escapeHtml(edu.gpa)}` : "";
+      const notes = [...(edu.notes || []), ...(edu.note ? [edu.note] : [])];
       return `
         <div class="education__line">
           <span class="education__year">${escapeHtml(edu.year)}</span>
           <p class="education__detail">
             <strong>${escapeHtml(credential)}</strong> — ${escapeHtml(edu.institution)}${gpa}
             ${edu.location ? `<span class="education__place">${escapeHtml(edu.location)}</span>` : ""}
+            ${notes.map((note) => `<span class="education__place">${escapeHtml(note)}</span>`).join("")}
           </p>
         </div>`;
     })

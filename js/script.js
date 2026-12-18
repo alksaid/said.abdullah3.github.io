@@ -13,7 +13,7 @@ const portfolioData = {
     locationShort: "Malang, Indonesia",
     aboutSnippet:
       "Recent work is Go, MongoDB, and React. Older screens I maintained used Knockout and Kendo. When a feature needed Python, it stayed behind the same API—Ask EPM on JK Lakshmi Cement works that way.",
-    bio: "I build production web systems for analytics, MIS, data quality, and reporting. I still want that code to be easy to change six months later. The day-to-day work is APIs, MongoDB, React front ends, and the fixes that keep client systems stable for banks, manufacturers, and operations teams. From September 2020 to September 2026 I was a software engineer at EACIIT, remote. Before that: PT Wiyasa Teknologi Nusantara (Go, React, Vue, Knockout), a short stint at PT KANO, PT Epson Batam (C#/ASP.NET), and a first role at CV Software Indonesia in Malang.",
+    bio: "I build production web systems for analytics, MIS, data quality, and reporting. I still want that code to be easy to change six months later. The day-to-day work is APIs, MongoDB, React front ends, and the fixes that keep client systems stable for banks, manufacturers, and operations teams. From September 2020 to September 2026 I was a software engineer at EACIIT, remote, including primary responsibility for reusable User Management, User Analytics, and Chat products. Before that: PT Wiyasa Teknologi Nusantara (Go, React, Vue, Knockout), a short stint at PT KANO, primary developer work at PT Epson Batam (C#/ASP.NET), and a first role at CV Software Indonesia in Malang.",
     metaDescription:
       "Said Abdullah — Software Engineer in Malang. 10+ years on client web applications, mostly Go, MongoDB, and React, for analytics, MIS, data quality, and reporting.",
     location: "Malang, East Java, Indonesia",
@@ -52,16 +52,17 @@ const portfolioData = {
       location: "Remote",
       duration: "Sep 2020 – Sep 2026",
       description:
-        "Full-stack work on Go, MongoDB, and React client products: analytics, MIS, data quality, and reporting. Feature work, releases, and production fixes.",
+        "Full-stack work on Go, MongoDB, and React client products: analytics, MIS, data quality, and reporting. On many projects I developed a substantial share of the modules, with the rest of the team.",
       achievements: [
-        "Built sales-planning screens, a data browser, APIs, and MongoDB aggregations with caching for JK Lakshmi Cement, including ESF forecast runs (simple exponential smoothing with MAPE-based alpha optimization and business-rule adjustments) shown in the UI",
-        "Connected Ask EPM language queries from the Go API to a Python service (FastAPI, LangGraph, AWS Bedrock)",
+        "Built sales-planning screens, a data browser, APIs, and cached MongoDB aggregations for JK Lakshmi Cement, including ESF forecast runs (simple exponential smoothing with MAPE-based alpha optimization and business-rule adjustments), so sales planning and dealer dashboards could run in the application",
+        "Integrated Ask EPM language queries from the Go API with a Python service (FastAPI, LangGraph, AWS Bedrock)",
         "Built and supported Healthium Optimus (HML): ingestion, validation, multi-entity reconciliation, receivables, and CEO/CFO/CXO reporting, through development, UAT, and production",
-        "Worked with the team on the design of SmartDQ and built the services and UI: profiling, data-quality rules, and scheduled checks on Hive and other sources via Apache Drill",
-        "Built and maintained Standard Chartered’s Data Mapping Tool with the SCB-DMT team: source-to-target mapping, gap analysis, and Informatica export, through versioned releases including v1.0.3",
-        "Developed AMALIA anti-money-laundering search—company and officer lookup, ownership networks, and entity resolution—with MongoDB indexing and lazy-loaded charts on multi-million-record collections",
-        "Maintained the Al Mansoori Directional Drilling Services (DDS) Reporter and contributed to TBC / TBOMS (Solr search) and RIDE (PetroAnalytica)",
-        "Built and integrated shared modules used by more than one product: user management, usage analytics, chat (WebSocket and ZeroMQ), and file upload"
+        "Collaborated with the team on the SmartDQ design and built the services and UI for profiling, data-quality rules, and scheduled checks on Hive through Apache Drill, replacing ad-hoc SQL and spreadsheet checks",
+        "Built and maintained Standard Chartered’s Data Mapping Tool with the SCB-DMT team, including source-to-target mapping, Informatica export, and unit tests, through versioned releases including v1.0.3",
+        "Developed AMALIA search and ownership views, and tuned MongoDB indexing and lazy-loaded charts so lookups on multi-million-record collections stayed usable",
+        "Maintained the Al Mansoori Directional Drilling Services (DDS) Reporter and kept field reporting consistent across releases. Contributed to TBC / TBOMS (Solr search) and RIDE",
+        "Served as primary person in charge of reusable User Management, User Analytics, and Chat. Integrated them into multiple projects, fixed defects, and coordinated changes so existing integrations kept working. A shared file-upload module was also integrated into more than one product",
+        "Reviewed code, tested implementations, refactored modules, optimized database queries, wrote technical documentation, and monitored production systems"
       ],
       technologies: ["Go", "MongoDB", "Solr", "React", "Python", "FastAPI", "LangGraph", "AWS Bedrock", "REST APIs", "WebSocket", "JavaScript"]
     },
@@ -83,9 +84,9 @@ const portfolioData = {
       duration: "Feb 2016 – Mar 2020",
       description: "Client projects: REST APIs, Go backends, React, Vue, and Knockout front ends, MongoDB, and maintenance.",
       achievements: [
-        "Delivered client web applications for Melon (Solr search), Ostro Contract Management, Nagarjuna Fertilizers, and SCB Pay",
+        "Delivered client modules for Melon (Solr search), Ostro Contract Management, Nagarjuna Fertilizers, and SCB Pay",
         "Built and maintained REST APIs, frontend modules, and the workflows between them",
-        "Handled troubleshooting, maintenance, and follow-on features after go-live"
+        "Troubleshot production issues after go-live and delivered follow-on features"
       ],
       technologies: ["Go", "MongoDB", "Solr", "React", "Vue", "Knockout.js", "JavaScript", "REST APIs"]
     },
@@ -94,11 +95,11 @@ const portfolioData = {
       company: "PT Epson Batam",
       location: "Batam, Kepulauan Riau, Indonesia",
       duration: "Aug 2013 – Nov 2015",
-      description: "Web and mobile enterprise applications. SQL Server was the database on this work.",
+      description: "Primary developer in the System Division for web and mobile enterprise applications, working with the team. SQL Server was the database on this work.",
       achievements: [
-        "Contributed to the ELOBBY application and GAPURO System Web and Mobile",
-        "Supported SWA Analysis and related application development",
-        "Participated in full-stack implementation, maintenance, and system improvement efforts"
+        "Developed, maintained, and improved ELOBBY, GAPURO System Web and Mobile, and SWA Analysis",
+        "Fixed defects and improved existing application code",
+        "Validated releases through System Integration Testing and User Acceptance Testing in the field"
       ],
       technologies: ["JavaScript", "HTML5", "CSS", "C#", "ASP.NET MVC", "PHP", "SQL Server"]
     },
@@ -110,9 +111,9 @@ const portfolioData = {
       description: "Entry-level software development.",
       achievements: [
         "Developed application features with Java, PHP, JavaScript, and MySQL",
-        "Did data-mining work as part of this role"
+        "Taught and trained students who wanted to graduate in several data mining topics, using Python libraries"
       ],
-      technologies: ["Java", "PHP", "JavaScript", "MySQL"]
+      technologies: ["Java", "PHP", "JavaScript", "MySQL", "Python"]
     }
   ],
 
@@ -123,7 +124,11 @@ const portfolioData = {
       major: "Information Technology",
       location: "Malang, East Java, Indonesia",
       year: "2006 – 2010",
-      gpa: "3.11 / 4.00"
+      gpa: "3.11 / 4.00",
+      notes: [
+        "Thesis: Academic information system for STMIK PPKIA Pradnya Paramita, built with Java 2 Platform, Micro Edition (J2ME) for use on a mobile phone.",
+        "Special programming assignment: WAP-based course registration system (KRS) for STMIK PPKIA Pradnya Paramita."
+      ]
     },
     {
       institution: "SMK Telkom Darul Ulum",
@@ -131,7 +136,11 @@ const portfolioData = {
       major: "",
       location: "Jombang, East Java, Indonesia",
       year: "2003 – 2006",
-      gpa: ""
+      gpa: "",
+      notes: [
+        "Industrial internship at TELKOM Indonesia, Tuban telephone branch (Kancatel).",
+        "Final project: School information website for SMA Negeri 1 Jombang."
+      ]
     }
   ],
 
@@ -294,7 +303,7 @@ const portfolioData = {
       problem:
         "The client needed one place for data quality on Hive and other analytical sources: metadata, validation rules, scheduled checks, failures, and remediation. Before that it was ad-hoc SQL and spreadsheets.",
       solution:
-        "I worked on the design with the team, and I built the services and the UI: metadata and rules, profiling, the rule runner, issue tracking, and user/ACL. Queries go through Apache Drill. Configuration and results sit in MongoDB.",
+        "Collaborated with the team on the design and built the services and the UI: metadata and rules, profiling, the rule runner, issue tracking, and user/ACL. Queries go through Apache Drill. Configuration and results sit in MongoDB. Scheduled checks replaced ad-hoc SQL and spreadsheets.",
       role:
         "Software Engineer — backend microservices (Go), API design, data integration (Drill/Hive/MongoDB), frontend features (React), deployment support, and production troubleshooting.",
       technologies: [
@@ -340,7 +349,7 @@ const portfolioData = {
       description: "Data-mapping tool for Standard Chartered: metadata, source-to-target mapping, and export toward Informatica.",
       problem: "The bank needed one tool to define data objects, keep mappings across source systems, see the gaps, and export mapping files the same way each time for the integration teams.",
       solution: "Go backend and a Knockout/Kendo UI. Role-based access, CRUD for masters and mappings, gap analysis, bulk import/export (including Informatica), General Master for metadata that changes, and JSON logs for operations.",
-      role: "Software Engineer — Go backend and the Knockout/Kendo UI, feature work, maintenance, and production support.",
+      role: "Software Engineer — Go backend and the Knockout/Kendo UI, feature work, unit tests, maintenance, and production support, with the SCB-DMT team.",
       technologies: [
         "Go",
         "MongoDB",
@@ -485,14 +494,14 @@ const portfolioData = {
       name: "Product Suite — User Mgmt, Analytics & Chat",
       category: "fullstack",
       categoryLabel: "Fullstack",
-      description: "Shared pieces used by more than one product: user management, usage analytics, and chat.",
-      problem: "The products needed shared user admin, usage analytics, and chat.",
-      solution: "Go, MongoDB, and React modules, integrated into the products that used them. The chat used WebSockets and ZeroMQ.",
-      role: "Software Engineer — module design, implementation, integration, and maintenance.",
+      description: "Reusable User Management, User Analytics, and Chat products, integrated into multiple projects.",
+      problem: "The products needed shared user admin, usage analytics, and chat that could be reused across projects.",
+      solution: "Implemented and maintained Go, MongoDB, and React modules, and integrated them into the projects that used them. The chat used WebSockets and ZeroMQ. Improvements were coordinated with the team so existing integrations kept working.",
+      role: "Primary person in charge of User Management, User Analytics, and Chat: implementation, integration into multiple projects, maintenance, defect fixes, and changes coordinated with the team so existing integrations kept working.",
       technologies: ["Go", "MongoDB", "React", "REST APIs", "WebSocket", "ZeroMQ"],
       features: ["User management", "Usage analytics", "Chat (WebSocket and ZeroMQ)"],
-      challenges: ["Making the same modules fit more than one product", "Auth, analytics, and real-time chat in one place"],
-      results: "Used from more than one product.",
+      challenges: ["Making the same modules fit more than one product", "Changing a shared product without breaking projects that already use it", "Auth, analytics, and real-time chat in one place"],
+      results: "Integrated into multiple projects. Changes were coordinated with the team so existing integrations kept working.",
       github: "#",
       liveDemo: "#",
       image: "./assets/images/project-1.svg"
@@ -523,8 +532,8 @@ const portfolioData = {
       categoryLabel: "Fullstack",
       description: "Web and mobile system for GAPURO operations, 2014–2015, while I was at Epson Batam.",
       problem: "GAPURO operations needed to run on both web and mobile.",
-      solution: "Contributed the web screens, the mobile side, and the ASP.NET services behind them.",
-      role: "Staff Programmer — web and mobile development and maintenance.",
+      solution: "Developed, maintained, and improved the web screens, the mobile side, and the ASP.NET services, with the team.",
+      role: "Primary developer in the System Division — developed, maintained, and improved the web and mobile application with the team, including System Integration Testing and User Acceptance Testing in the field.",
       technologies: ["JavaScript", "HTML5", "CSS", "C#", "ASP.NET MVC"],
       features: ["Web modules", "Mobile support", "Operational workflows used by both"],
       challenges: ["Keeping web and mobile on the same workflows"],

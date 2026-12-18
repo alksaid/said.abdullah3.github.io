@@ -138,16 +138,17 @@ def main() -> None:
         (
             "Software Engineer, EACIIT",
             "Sep 2020 - Sep 2026  |  Remote",
-            "Client products for analytics, MIS, data quality, and reporting.",
+            "Client products for analytics, MIS, data quality, and reporting. On many of these projects I developed a substantial share of the modules, with the rest of the team.",
             [
-                "Built sales-planning screens, a data browser, APIs, and MongoDB aggregations with caching for JK Lakshmi Cement's sales and dealer analytics platform (Go, React, MongoDB), including ESF forecast runs (simple exponential smoothing with MAPE-based alpha optimization and business-rule adjustments) shown in the UI.",
-                "Connected Ask EPM, the platform's language-query feature, from the Go API to a Python service (FastAPI, LangGraph, AWS Bedrock).",
-                "Built and supported Healthium Optimus, an MIS for Healthium Medtech: file ingestion and validation, multi-entity reconciliation, receivables, and CEO/CFO/CXO reporting, released through development, UAT, and production.",
-                "Worked with the team on the design of SmartDQ and built the services and UI for profiling, configurable data-quality rules, and scheduled checks on Hive and other analytical sources through Apache Drill.",
-                "Built and maintained Standard Chartered's Data Mapping Tool with the SCB-DMT team (Go, MongoDB, Knockout.js, Kendo UI): source-to-target mapping, gap analysis, and repeatable export to Informatica, through versioned releases including v1.0.3.",
-                "Developed AMALIA, an anti-money-laundering search application: company and officer lookup, ownership networks, and entity resolution, with MongoDB indexing and lazy-loaded relationship charts on multi-million-record collections.",
-                "Maintained the Al Mansoori Directional Drilling Services (DDS) Reporter, and contributed to TBC / TBOMS (True Buddy Operations Management System; Solr search) and to RIDE on the PetroAnalytica line.",
-                "Built and integrated shared modules - user management, usage analytics, chat (WebSocket and ZeroMQ), and file upload - used by more than one product.",
+                "Built sales-planning screens, a data browser, APIs, and cached MongoDB aggregations for JK Lakshmi Cement (Go, React, MongoDB), including ESF forecast runs (simple exponential smoothing with MAPE-based alpha optimization and business-rule adjustments), so sales planning, dealer operations, and leadership dashboards could run in the application.",
+                "Integrated Ask EPM language queries from the Go API with a Python service (FastAPI, LangGraph, AWS Bedrock), keeping that feature behind the same API.",
+                "Built and supported Healthium Optimus for Healthium Medtech: file ingestion, validation, multi-entity reconciliation, receivables, and CEO/CFO/CXO reporting, and carried the MIS through development, UAT, and production.",
+                "Collaborated with the team on the SmartDQ design and built the services and UI for profiling, data-quality rules, and scheduled checks on Hive through Apache Drill, replacing ad-hoc SQL and spreadsheet checks. The platform runs in production under systemd.",
+                "Built and maintained Standard Chartered's Data Mapping Tool with the SCB-DMT team (Go, MongoDB, Knockout.js, Kendo UI): source-to-target mapping, gap analysis, Informatica export, and unit tests, through versioned releases including v1.0.3.",
+                "Developed AMALIA search, ownership networks, and entity resolution, and tuned MongoDB indexing and lazy-loaded charts so lookups on multi-million-record collections stayed usable.",
+                "Maintained the Al Mansoori Directional Drilling Services (DDS) Reporter, troubleshooting production issues and keeping field reporting consistent across releases. Contributed backend, frontend, and Solr search work on TBC / TBOMS, and backend and React modules on RIDE.",
+                "Served as primary person in charge of reusable User Management, User Analytics, and Chat products. Implemented and integrated them into multiple projects, maintained them, fixed defects, and coordinated improvements with team approval so existing integrations kept working. A shared file-upload module was also integrated into more than one product.",
+                "Reviewed code, tested implementations, refactored existing modules, optimized database queries, wrote technical documentation, and monitored production systems while maintaining the client applications.",
             ],
         ),
         (
@@ -161,8 +162,8 @@ def main() -> None:
             "Feb 2016 - Mar 2020  |  Surabaya",
             None,
             [
-                "Delivered client web applications for Melon (Solr search), Ostro Contract Management, Nagarjuna Fertilizers, and SCB Pay.",
-                "Built and maintained REST APIs, React, Vue, and Knockout.js front ends, and MongoDB-backed workflows, including fixes after go-live.",
+                "Delivered client modules for Melon (Solr search), Ostro Contract Management, Nagarjuna Fertilizers, and SCB Pay.",
+                "Built and maintained REST APIs, React, Vue, and Knockout.js front ends, and MongoDB workflows, then troubleshot and fixed issues after go-live.",
             ],
         ),
         (
@@ -170,14 +171,18 @@ def main() -> None:
             "Aug 2013 - Nov 2015  |  Batam",
             None,
             [
-                "Contributed to ELOBBY and GAPURO System Web and Mobile, and supported SWA Analysis, using C#, ASP.NET MVC, PHP, JavaScript, and SQL Server.",
+                "Served as primary developer in the System Division for ELOBBY, GAPURO System Web and Mobile, and SWA Analysis, building, maintaining, and improving the applications with the team, using C#, ASP.NET MVC, PHP, JavaScript, and SQL Server.",
+                "Fixed defects, improved existing code, and validated releases through System Integration Testing and User Acceptance Testing in the field.",
             ],
         ),
         (
             "Programmer, CV Software Indonesia",
             "Apr 2011 - Oct 2011  |  Malang",
             None,
-            ["Developed application features with Java, PHP, JavaScript, and MySQL, including data-mining work on this job."],
+            [
+                "Developed application features with Java, PHP, JavaScript, and MySQL.",
+                "Taught and trained students who wanted to graduate in several data mining topics, using Python libraries.",
+            ],
         ),
     ]
 
@@ -200,7 +205,14 @@ def main() -> None:
     paragraph(
         pdf,
         "Bachelor's degree, Information Technology (S.Kom) - STMIK PPKIA Pradnya Paramita, "
-        "Malang - 2006-2010",
+        "Malang - 2006-2010\n"
+        "Thesis: Academic information system for STMIK PPKIA Pradnya Paramita, built with Java 2 "
+        "Platform, Micro Edition (J2ME) for use on a mobile phone.\n"
+        "Special programming assignment: WAP-based course registration system (KRS) for STMIK PPKIA "
+        "Pradnya Paramita.\n"
+        "Vocational high school - SMK Telkom Darul Ulum, Jombang - 2003-2006\n"
+        "Industrial internship at TELKOM Indonesia, Tuban telephone branch (Kancatel).\n"
+        "Final project: School information website for SMA Negeri 1 Jombang.",
     )
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
